@@ -15,7 +15,7 @@ import time
 import os
 import shutil
 
-GIFT_TARGET = "Beny"
+GIFT_TARGET = "Milioner"
 
 is_active = False
 
